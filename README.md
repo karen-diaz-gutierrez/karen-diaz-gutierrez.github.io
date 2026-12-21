@@ -97,9 +97,9 @@ y `.jpg` como respaldo. Si cambias una, cambia las dos o quita la línea `<sourc
 ## 4. Decisiones de privacidad ya aplicadas
 
 - **Cartas de recomendación**: los PDF publicados en `assets/docs/` son **copias censuradas**. Se
-  taparon los correos y teléfonos de las tres personas que firman. Se conservan nombre, cargo y
+  taparon los correos y teléfonos de las cuatro personas que firman. Se conservan nombre, cargo y
   empresa. En las dos cartas de texto el dato se eliminó del archivo, no solo se tapó visualmente;
-  la de Javier Roblero se rasterizó para que no quede capa recuperable. Los originales siguen
+  las de Javier Roblero y Patricia Berjón se rasterizaron para que no quede capa recuperable. Los originales siguen
   intactos en `Cartas de recomendación/`.
 - **Certificados**: solo aparecen como texto. No se publicó el PDF del TOEFL (contiene fecha de
   nacimiento, dirección y parte del número de pasaporte) ni el diploma de Ipartek (contiene número
